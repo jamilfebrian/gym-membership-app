@@ -1,0 +1,262 @@
+/* ==========================================================================
+   GymPulse - Admin Panel Light Theme (High Contrast & Legible)
+   ========================================================================== */
+
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100vh;
+    background-color: #F8FAFC !important;
+    color: #0F172A !important;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+[x-cloak] {
+    display: none !important;
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: #F1F5F9;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #CBD5E1;
+    border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #94A3B8;
+}
+
+/* ==========================================================================
+   SIDEBAR (DARK SLATE FOR PROFESSIONAL DASHBOARD CONTRAST)
+   ========================================================================== */
+aside {
+    background: #0F172A !important;
+    border-right: 1px solid #1E293B !important;
+    color: #F8FAFC !important;
+}
+
+aside nav a {
+    color: #94A3B8 !important;
+    transition: all 0.2s ease;
+}
+
+aside nav a:hover {
+    color: #FFFFFF !important;
+    background: #1E293B !important;
+}
+
+aside nav a.bg-lime-500, aside nav a.bg-volt {
+    background: #84CC16 !important;
+    color: #0F172A !important;
+    font-weight: 700 !important;
+}
+
+aside nav a.bg-lime-500 svg, aside nav a.bg-volt svg {
+    color: #0F172A !important;
+}
+
+aside .text-white {
+    color: #FFFFFF !important;
+}
+
+aside .text-slate-400 {
+    color: #94A3B8 !important;
+}
+
+/* ==========================================================================
+   MAIN CONTENT AREA (CRISP WHITE ON LIGHT SLATE)
+   ========================================================================== */
+main {
+    background-color: #F8FAFC !important;
+    color: #0F172A !important;
+}
+
+/* Base Card Overrides */
+main .bg-base-card {
+    background-color: #FFFFFF !important;
+    border: 1px solid #E2E8F0 !important;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04), 0 1px 2px rgba(15, 23, 42, 0.02);
+}
+
+main .bg-base {
+    background-color: #FFFFFF !important;
+    border: 1px solid #CBD5E1 !important;
+}
+
+main .border-base-line {
+    border-color: #E2E8F0 !important;
+}
+
+/* Headings & Text Overrides in Main */
+main h1, main h2, main h3, main h4, main h5, main h6 {
+    color: #0F172A !important;
+}
+
+main .text-white {
+    color: #0F172A !important;
+}
+
+/* Explicit high-contrast text rules */
+main .text-slate-950,
+main .text-slate-900,
+main .text-slate-800,
+main .font-display,
+main strong,
+main b {
+    color: #0F172A !important;
+}
+
+main .text-slate-700 {
+    color: #334155 !important;
+}
+
+main .text-slate-600 {
+    color: #475569 !important;
+}
+
+main .text-slate-500 {
+    color: #64748B !important;
+}
+
+main .text-slate-400 {
+    color: #64748B !important;
+}
+
+/* Preserve text-white for elements with explicit dark background */
+main .bg-slate-900 .text-white,
+main .bg-slate-950 .text-white,
+main .bg-slate-800 .text-white,
+main button.bg-slate-900,
+main button.bg-slate-900 *,
+main a.bg-slate-900,
+main a.bg-slate-900 *,
+main .btn-primary,
+main .btn-primary * {
+    color: #FFFFFF !important;
+}
+
+main .text-slate-200,
+main .text-slate-300 {
+    color: #334155 !important;
+}
+
+/* POS Price & Numeric values guarantee high visibility */
+.pos-price,
+[x-text*="formatRupiah"],
+[x-text*="toLocaleString"],
+[x-text*="p.price"],
+[x-text*="item.price"],
+[x-text*="totalAmount"],
+[x-text*="subtotal"] {
+    color: #0F172A !important;
+    font-weight: 800;
+}
+
+/* Number Values & Stat Accents */
+main .text-volt {
+    color: #4D7C0F !important;
+}
+
+main .bg-volt {
+    background-color: #65A30D !important;
+    color: #FFFFFF !important;
+}
+
+main .bg-volt\/10 {
+    background-color: #ECFCCB !important;
+    color: #3F6212 !important;
+}
+
+main .text-coral {
+    color: #DC2626 !important;
+}
+
+main .bg-coral {
+    background-color: #DC2626 !important;
+    color: #FFFFFF !important;
+}
+
+main .bg-coral\/10 {
+    background-color: #FEE2E2 !important;
+    color: #991B1B !important;
+}
+
+/* ==========================================================================
+   INPUTS, SELECTS & FORMS
+   ========================================================================== */
+main input:not([type="checkbox"]):not([type="radio"]),
+main select,
+main textarea {
+    background-color: #FFFFFF !important;
+    color: #0F172A !important;
+    border: 1px solid #CBD5E1 !important;
+    border-radius: 0.75rem;
+}
+
+main input:focus,
+main select:focus,
+main textarea:focus {
+    background-color: #FFFFFF !important;
+    border-color: #65A30D !important;
+    box-shadow: 0 0 0 3px rgba(101, 163, 13, 0.15) !important;
+    outline: none !important;
+}
+
+main input::placeholder,
+main textarea::placeholder {
+    color: #94A3B8 !important;
+}
+
+/* ==========================================================================
+   TABLES & LISTS
+   ========================================================================== */
+main table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+main table th {
+    background-color: #F8FAFC !important;
+    color: #475569 !important;
+    font-weight: 600 !important;
+    font-size: 0.75rem !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.05em !important;
+    border-bottom: 1px solid #E2E8F0 !important;
+}
+
+main table td {
+    color: #0F172A !important;
+    border-bottom: 1px solid #F1F5F9 !important;
+}
+
+main table tbody tr:hover {
+    background-color: #F8FAFC !important;
+}
+
+/* RFID Pulse */
+.rfid-checkin-pulse {
+    animation: rfidLightPulse 1.2s ease-out;
+}
+
+@keyframes rfidLightPulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(101, 163, 13, 0.4);
+        border-color: #65A30D;
+    }
+    70% {
+        box-shadow: 0 0 0 10px rgba(101, 163, 13, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(101, 163, 13, 0);
+    }
+}
